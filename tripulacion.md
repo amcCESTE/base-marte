@@ -9,4 +9,5 @@
 7. Fernandez (comandante)
 8. Ramon (jefe de maquinas)
 9. Ken (piloto)
-10. Kin (limpieza)
+10. Manu (jecotar)
+11. Kin (limpieza)
