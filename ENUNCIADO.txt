@@ -1,0 +1,7 @@
+ENUNCIADO PARA HACER.
+1. En parejas, crea un proyecto que tenga la rama main protegida, README y .gitignore.
+2. Cada persona del grupo abre una nueva rama y un PR con una funcionalidad distina.
+3. Provocad y resolved un conflicto real entre los diferentes de cada uno PR.
+4. Revisad el pr uno del otro, pedid un cambio y aplicarlo.
+5. Integrad con squash and merge y borrad las ramas.
+6. Cread la version v1.0.0 y publicadla como Release.
